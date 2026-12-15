@@ -7,3 +7,6 @@
 - [x] Two rows
 - [x] Equal timestamps
 - [ ] One row with the field missing
+
+- [Python statistics](https://docs.python.org/3/library/statistics.html)
+- [NumPy reference](https://numpy.org/doc/stable/reference/)
