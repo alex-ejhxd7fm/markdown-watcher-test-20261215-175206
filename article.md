@@ -1,3 +1,5 @@
+# Keeping a Useful Project Log
+
 A project log gives teammates a place to catch up on decisions and handoffs. Start small and update it whenever a decision changes the work.
 
 ## What belongs in the log
