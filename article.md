@@ -13,3 +13,7 @@ Give each entry a date and a short heading. Link to supporting notes when the de
 ## Example entry
 
 **Decision:** Keep the weekly report to one page. **Reason:** Readers need the highlights before the planning meeting. **Next step:** Draft the first version on Friday.
+
+## Review it once a week
+
+Spend five minutes closing completed follow-ups and checking that open items have an owner. That quick review keeps the log useful for the next person who reads it.
